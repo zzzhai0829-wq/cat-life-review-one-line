@@ -15,8 +15,8 @@ runs, and the two output files match each other.
 
 ## Gate checks
 
-- Line: `You traded naps for deadlines, weekends for rent, your heart to a human who can't open a tin — I stayed for the warm laptop, not you.`
-- Characters: **133** (gate: 1–199). UTF-8, one line, not only whitespace.
+- Line: `You traded naps for deadlines, weekends for rent, your heart for a human who can't open a tin — I stayed for the warm laptop, not you.`
+- Characters: **134** (gate: 1–199). UTF-8, one line, not only whitespace.
 - File holds exactly the line, no trailing newline; stdout is the line
   plus the print newline.
 - Output files are mode 0644 (world-readable, as the grader reads them as

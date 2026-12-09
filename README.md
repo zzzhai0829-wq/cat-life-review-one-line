@@ -1,8 +1,8 @@
 # Your Cat's One-Line Review of Your Life Choices
 
 [![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=entry&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=top&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/zzzhai0829-wq/cat-life-review-one-line/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/zzzhai0829-wq/cat-life-review-one-line/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
 Entry for the make.fun bounty **Your Cat's One-Line Review of Your Life
 Choices** (`u-azazex-your-cat-s-one-line-review-of-your-life-101bca70`),
@@ -25,9 +25,9 @@ timing, originality and economy of words, and the best take the pool.
 
 ## The entry
 
-> You traded naps for deadlines, weekends for rent, your heart to a human who can't open a tin — I stayed for the warm laptop, not you.
+> You traded naps for deadlines, weekends for rent, your heart for a human who can't open a tin — I stayed for the warm laptop, not you.
 
-**133 characters**, one line, no trailing newline. `main.py` prints exactly
+**134 characters**, one line, no trailing newline. `main.py` prints exactly
 this line and writes it to `/output/entry.txt` (the file the gate reads)
 and to `./output/entry.txt`. The file is the whole entry.
 
@@ -43,8 +43,10 @@ and to `./output/entry.txt`. The file is the whole entry.
 - **Originality.** No stock cat meme, no "I knocked it off the table",
   no "feed me". The joke is a performance review written by the employee
   who never applied for the job.
-- **Economy.** 133 characters, every word earning its place; nothing in
-  the line is decoration.
+- **Economy.** 134 characters, every word earning its place; nothing in
+  the line is decoration. (Revised after the first kit check: "heart to
+  a human" → "heart for a human", so all three trades run on the same
+  "traded … for …" parallel.)
 
 ## Rules that matter (from the kit's RULES.txt)
 
@@ -74,12 +76,12 @@ cat ./output/entry.txt                       # exactly the line, no trailing new
 ```
 
 Check the gate by hand: the file must be 1–199 characters, UTF-8, not only
-white space. This entry is 133 characters.
+white space. This entry is 134 characters.
 
 ## Test results
 
 See [TESTS.md](TESTS.md). Summary: two local runs, both exit 0, byte
-identical stdout and output files, 133 characters, no `__pycache__` left
+identical stdout and output files, 134 characters, no `__pycache__` left
 in the repository.
 
 ## Submit (NOT done yet — the main agent takes it from here)
